@@ -1,0 +1,16 @@
+#Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+data/raw/
+data/processes/
+
+#IDE settings
+.vscode/
+
+# Environment variables
+.env
