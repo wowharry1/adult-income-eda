@@ -1,17 +1,17 @@
-# Adult Cencus Income EDA (Exploratory Data Analysis) project
+# Adult Census Income EDA project
 
 ## Overview
 
-Main objective of this project is to perform EDA on the Adult Census Income dataset.
+The main objective of this project is to perform exploratory data analysis (EDA) on the Adult Census Income dataset.
 
-The goal isto understand its data characteristic, and identify if the data is usable.
+The goal is to understand the characteristics of the dataset, and evaluate its suitability for machine learning.
 
-Secondary objective is to find how each features have contributed to the incomes
+A secondary objective is to find how each feature is associated with income.
 
 ## Objectives
 
 - Understand how the dataset is structured
-- Analyze if there are faults in the dataset (ie. missing data, quality, etc...)
+- Identify data quality issues (i.e. missing values)
 - Explore how features are distributed in the dataset
 - Investigate how the features and income are related.
 - Visualize statistical patterns. 
@@ -22,4 +22,38 @@ Secondary objective is to find how each features have contributed to the incomes
 - Dataset: Adult Census Income
 - Samples: 48842
 - Features: 14
-- url: https://archive.ics.uci.edu/dataset/2/adult
+- URL: https://archive.ics.uci.edu/dataset/2/adult
+
+## Installation
+
+Create and activate a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install the required dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Usage
+
+```bash
+python main.py
+```
+
+## Project Structure
+
+- `src/`: Reusable data analysis modules.
+- `learning/`: Learning exercises and programming notes.
+- `reports/`: Data analysis reports.
+- `figures/`: Visualizations.
+
+## Development Environment
+
+- Python 3.14.4
+- WSL2 (Ubuntu)
+- Visual Studio Code

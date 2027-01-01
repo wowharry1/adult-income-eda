@@ -1,0 +1,32 @@
+wsl -d Ubuntu
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install numpy pandas matplotlib seaborn ucimlrepo
+python -m pip check
+python -c "import numpy, pandas, matplotlib, seaborn, ucimlrepo; print('All imports susseccful')"
+code .
+python -m pip freeze
+python -m pip freeze > requirements.txt
+cat requirements.txt
+git init -b main
+ls -a
+git status
+git add README.md
+git status
+git add .
+git status
+git commit -m "message"
+git log --oneline
+git status
+git remote add origin repourl
+git push -u origin main
+
+python main.py
+
+git status
+git diff    just use it on the browser is not that good
+git add .
+git diff --cached --stat
+git commit -m "message"
+git push
