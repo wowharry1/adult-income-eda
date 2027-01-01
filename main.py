@@ -4,10 +4,14 @@ from src.data_quality import (
     summarize_missing_values, 
     count_missing_rows, 
     count_duplicates, 
-    get_duplicated_rows, 
     summarize_target, 
     calculate_complete_rate, 
-    count_joint_missing)
+    count_joint_missing,
+    get_duplicated_groups,
+    count_duplicated_rows,
+    count_duplicated_groups,
+    summarize_duplicated_groups,
+    largest_duplicated_group)
 
 
 def main():
@@ -35,7 +39,11 @@ def main():
     print("Joint Missing Values:", count_joint_missing(df_clean, "occupation", "workclass"))
 
     print("\n--- Duplicated Rows ---")
-    print(get_duplicated_rows(df_clean).head())
+    print(get_duplicated_groups(df_clean))
+    print("Duplicated Rows count:", count_duplicated_rows(df_clean))
+    print("Total Rows in Duplicate Groups:", count_duplicated_groups(df_clean))
+    print("Largest Duplicated Group:", largest_duplicated_group(df_clean))
+    print(summarize_duplicated_groups(df_clean))
 
 if __name__ == "__main__":
     main()
